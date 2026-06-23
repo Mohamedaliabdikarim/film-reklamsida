@@ -1,0 +1,79 @@
+/* Övning 7: CSS för Spider-Man: No Way Home-reklamsidan
+   Färgerna är inspirerade av filmens poster: mörk bakgrund, rött och blått. */
+
+/* Grundfärger för hela sidan (för- och bakgrundsfärg med relevans till filmen) */
+body {
+  background-color: #0b1a3a;   /* mörkblå – Spider-Mans dräkt */
+  color: #f5f5f5;              /* ljus text för bra kontrast */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  /* Text och videoinnehåll skall vara centrerat */
+  text-align: center;
+}
+
+/* Rubriker i Spider-Man-rött */
+h1, h2 {
+  color: #e62429;   /* Marvel-rött */
+}
+
+/* Header */
+header {
+  padding: 20px;
+}
+
+header img {
+  width: 300px;            /* mindre och lagom stor */
+  max-width: 80%;          /* krymper på små skärmar */
+  height: auto;
+  border-radius: 20px;     /* runda hörn */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);  /* mjuk skugga */
+}
+
+/* Informations- och trailer-sektioner */
+section {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;   /* centrerar själva blocken */
+}
+
+/* Centrera iframe (video) – den är inline, så vi gör behållaren centrerad */
+iframe {
+  max-width: 100%;
+  border: 3px solid #e62429;
+}
+
+/* Länklistan skall vara horisontell */
+nav ul {
+  list-style: none;   /* tar bort punkterna */
+  padding: 0;
+  display: flex;
+  justify-content: center;   /* centrerar länkarna */
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e62429;
+}
+
+/* Footern skall vara 50px hög och ha annan bakgrundsfärg än resten av sidan */
+footer {
+  height: 50px;
+  background-color: #e62429;   /* rött – skiljer sig från den mörkblå sidan */
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 12px;
+}
